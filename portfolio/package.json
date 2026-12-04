@@ -1,0 +1,7 @@
+{
+  "name": "yashraj-portfolio",
+  "private": true,
+  "type": "module",
+  "description": "Personal portfolio of Yashraj Rathod. Static site plus one Vercel function (api/contact.js).",
+  "engines": { "node": ">=18" }
+}

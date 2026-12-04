@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page not found | Yashraj Rathod</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <style>
+    .nf { position: relative; z-index: 1; min-height: 100vh; display: grid; place-items: center; text-align: center; padding: 2rem; }
+    .nf h1 { font-size: clamp(4rem, 18vw, 9rem); margin: 0; line-height: 1; color: var(--accent); text-shadow: 0 0 40px rgba(168,85,247,.4); }
+    .nf p { color: var(--muted); margin: 1rem 0 2rem; }
+  </style>
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <main class="nf"><div>
+    <h1 class="display">404</h1>
+    <p>This page drifted off into space.</p>
+    <a class="pill" href="/">Back to the portfolio</a>
+  </div></main>
+  <script type="module" src="/js/starfield.js"></script>
+</body>
+</html>
